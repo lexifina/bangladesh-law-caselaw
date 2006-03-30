@@ -41,7 +41,7 @@ Heard on 28.08.2024 and Judgment on 22.10.2024.
 This Rule was issued calling upon the opposite party No.1 to 
 show cause as to why the  judgment ad decree dated 08.04.2008 passed 
 by the learned Additional District Judge, Thakurgaon in Other Appeal 
-No.41 of 2006 allowed the appeal reversing those of the judgment and 
+No.11 of 2006 allowed the appeal reversing those of the judgment and 
 decree dated 30.03.2006 passed by the learned Senior Assistant Judge, 
 Peergonj, Thakurgaon in Other Suit No.26 of 2003 dismissing the suit 
 should not be set aside and or pass such other or further order or orders 
@@ -115,8 +115,8 @@ was defendant No.29. Above partition suit has been decreed on contest
 against defendant No.29 and defendant No.2 got a separate saham for 
 941
 2 decimal land. The plaintiff as defendant No.29 got separate saham 
-for 4511
-15 decimal land. The legality and propriety of above preliminary 
+for 451
+2 decimal land. The legality and propriety of above preliminary 
 decree of above partition suit was not challenged by any party. Since 
 defendant No.1 purchased disputed 4 decimal land during pendency of 
 above partition suit he shall get his land out of the saham of the 
@@ -224,7 +224,7 @@ Rule issued in this connection deserves to be made absolute.
 In the result, the Rule is hereby made absolute.  
 The impugned judgment ad decree dated 08.04.2008 passed by 
 the learned Additional District Judge, Thakurgaon in Other Appeal 
-No.41 of 2006 is set aside and those dated 30.03.2006 passed by the 
+No.11 of 2006 is set aside and those dated 30.03.2006 passed by the 
 learned Senior Assistant Judge, Peergonj, Thakurgaon in Other Suit 
 No.26 of 2003 is restored.  
  
