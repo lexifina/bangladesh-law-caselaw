@@ -1,0 +1,140 @@
+D:\Naher B.O. Criminal\498 MOTION\Motion 498\18.02.2024\T_92607_Md_Bellal_Rari_Barishal_RULE_BAIL.doc 
+q¡C­L¡VÑ ®g±Sc¡l£ glj ew-35 
+ 
+20 
+h¡wm¡®cn p¤fË£j­L¡VÑ 
+q¡C­L¡VÑ ¢hi¡N 
+Bf£m pÇf¢LÑa 
+ 
+ 
+­g±Sc¡l£ 
+­Sm¡: Barishal                    (Under Section 498 of the Code of Criminal Procedure)  
+­g±Sc¡l£ L¡kÑ¢h¢d BC­el 435 d¡l¡l Ad£­e ¢l¢ine 
+ew 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Md. Bellal Rari     B­hceL¡l£ 
+j¡dÉj        
+Mr. Md. Muslem Uddin Bhuiyan, Advocate 
+ 
+he¡j 
+ 
+ 
+ 
+The State  
+ 
+ 
+Mr. Sujit Chatterjee, D.A.G.with 
+    
+ 
+Ms. Farhana Afroze Runa, A.A.G. 
+ 
+ 
+Md. Abdul Aziz Masud, A.A.G. 
+ 
+ 
+Md. Shamim Khan, A.A.G. fË¢afr 
+ 
+ 
+ 
+ 
+                            fË¢afr 
+ 
+ 
+ 
+fËbj Bc¡ma 
+ 
+ 
+ 
+jÉ¡¢S­øÊV, 
+ 
+ 
+ 
+a¡¢lM   
+ 
+ 
+20 
+n¡¢Ù¹ J cä¡­cn 
+                                         Present: 
+ 
+ 
+   Mr. Justice S M Kuddus Zaman 
+                                            And 
+ 
+             Mr. Justice Md. Ali Reza 
+ 
+Bf£m Bc¡ma  
+ 
+ 
+ 
+ 
+a¡¢lM   
+ 
+ 
+20 
+ 
+L¡NSfœ h¡ B­c­nl 
+œ²¢jL ew 
+a¡¢lM 
+­e¡V Hhw B­cn 
+ü¡rl 
+ 
+ 
+18.02.2024 
+ 
+  
+  
+Let a Rule be issued calling upon the opposite 
+party to show cause as to why the accused-petitioner 
+should not be enlarged on bail in Sessions Case No. 07 
+of 2014 arising out of Hijla Police Station Case No. 04 
+dated 17.05.2010 corresponding to G.R. Case No. 44 of 
+2010 under sections 302 of the Penal Code, now 
+
+D:\Naher B.O. Criminal\498 MOTION\Motion 498\18.02.2024\T_92607_Md_Bellal_Rari_Barishal_RULE_BAIL.doc 
+pending in the Court of learned Additional Sessions 
+Judge, 2nd Court, Barishal and/or pass such other or 
+further order or orders as to this Court may seem fit and 
+proper.  
+        The Rule is made returnable within 6(six) weeks 
+from date. 
+      Pending disposal of the Rule, let the accused 
+petitioner Md. Bellal Rari, son of late Abdul Goni Rari 
+be enlarged on ad-interim bail till disposal of the Rule 
+on furnishing bail bond to the satisfaction of the 
+learned Additional Sessions Judge, 2nd Court, Barishal.   
+       The concern Court is at liberty to cancel the bail, if 
+the accused-petitioner misuses the privilege of bail. 
+          Let this matter be placed in the list for hearing on 
+28.05.2024. 
+ 
+ 
+ 
+ 
+ 
+ 
+Naher, B.O. 
+         
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ âøhÉx L¡­m¡ L¡¢m­a A¢gp ®e¡­Vl HL¢V œ²¢jL eðl Hhw m¡m L¡¢m­a ®L¡­VÑl B­c­nl B­lL¢V œ²¢jL eðl qC­hz 
+       ew pfj (h¡x h¡x ®L¡x)/®i¢Vw/g-110/85-3583 
